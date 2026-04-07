@@ -24,11 +24,21 @@
 <div id="bios" class="container">
     <!-- Each card represents an individual team member -->
     <div class="card">
-        <h2>John Doe</h2>
-        <p>Frontend Developer</p>
-        <button onclick="toggleBio('bio1')">Show Bio</button>
-        <p id="bio1" class="bio">John is a skilled frontend developer with 5 years of experience in creating responsive web applications.</p>
+        <img src="https://substackcdn.com/image/fetch/$s_!IHc5!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff95d196a-a36a-4480-b826-c635260be3b8_735x766.jpeg" alt="Salahuddin Ilyas avatar" class="avatar">
+        <div class="member-name">Salahuddin Ilyas</div>
+        <div class="member-role"><i class="fas fa-laptop-code"></i> Frontend Developer</div>
+        <div class="moodboard">
+            <img src="https://upload.wikimedia.org/wikipedia/en/0/00/Windows98.png" alt="Moodboard" class="mood-img" title="Windows 98">
+            <img src="https://miro.medium.com/v2/resize:fit:1100/format:webp/0*6_EScvqK9CSUjJFw.jpg" alt="Inspiration" class="mood-img" title="Tech Inspiration" onerror="this.style.display='none'">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTuQHWvZDqi0sGCK3TSFYFLE7iTt1dYsb_zw&s" alt="Retro computing" class="mood-img" title="Retro aesthetic" onerror="this.style.display='none'">
+        </div>
+        
+        <button onclick="toggleBio('bio1')"><i class="fas fa-user-astronaut">            
+    </i> Show Bio</button>
+        <p id="bio1" class="bio-text">Salahuddin is a skilled frontend developer with 3 years of experience in creating responsive web applications. He draws inspiration from retro design aesthetics and modern web technologies.</p>
     </div>
+
+    
     <div class="card">
         <h2>Jane Smith</h2>
         <p>Backend Developer</p>
