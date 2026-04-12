@@ -1,101 +1,45 @@
-/* General page styling */
-body {
-    font-family: "Trebuchet MS", "Segoe UI", sans-serif;
-    background-color: #fdf8f4;
-    color: #2f2a2a;
-    margin: 0;
-    padding: 0;
-}
+/* --- Individual Theme Styling --- */
 
-/* Header section styling */
-header {
-    background: #f9829e;
-    color: #3a2a23;
-    padding: 10px 0;
-    text-align: center;
+/* Sai - Cybersecurity Theme */
+.sai-card {
+    border-top: 5px solid #00d4ff;
+    background: #f0faff;
 }
+.sai-card .member-name { color: #0047AB; font-family: 'Courier New', monospace; }
 
-/* Styling for team logo image */
-.team-logo {
-    width: 150px; /* Adjust the size as needed */
-    margin-top: 10px;
+/* Evan - Music Theme */
+.evan-card {
+    border-top: 5px solid #7bbf9f;
+    background: #f4fff9;
 }
+.evan-card .member-name { color: #2e5a44; font-style: italic; }
 
-/* Menu button styling */
-header nav {
-    margin-top: 10px;
+/* Salahuddin - Retro Theme */
+.salahuddin-card {
+    border-top: 5px solid #f9829e;
+    background: #fffafa;
 }
+.salahuddin-card .member-name { font-family: 'Trebuchet MS', sans-serif; font-weight: bold; }
 
-header nav button {
-    background: #7bbf9f;
-    color: white;
-    border: none;
-    padding: 10px 15px;
-    border-radius: 5px;
-    cursor: pointer;
-    margin: 0 5px;
+/* Tony - Engineer Theme */
+.tony-card {
+    border-top: 5px solid #66a88b;
+    background: #f5fcf9;
 }
+.tony-card .member-name { text-transform: uppercase; letter-spacing: 1px; }
 
-header nav button:hover {
-    background: #66a88b;
+/* Emily - Design Theme */
+.emily-card {
+    border-top: 5px solid #ffcc00;
+    background: #fffef0;
 }
+.emily-card .member-name { font-family: 'Georgia', serif; }
 
-/* Flex container for team bios and vision sections */
-.container {
-    width: 80%;
-    margin: 20px auto;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-}
-
-/* Card styling for individual team bios */
-.card {
-    background: #fffefc;
-    border-radius: 8px;
-    box-shadow: 0 2px 8px rgba(92, 68, 54, 0.12);
-    margin: 10px;
-    padding: 20px;
-    flex: 1 1 calc(30% - 40px);
-    text-align: center;
-    transition: transform 0.2s;
-}
-
-.card:hover {
-    transform: scale(1.05);
-}
-
-h2 {
-    margin: 0 0 10px;
-}
-
-/* Styling for member avatars */
-.member-avatar {
-    width: 140px;
-    aspect-ratio: 1 / 1;
-    object-fit: cover;
-    display: block;
-    margin: 0 auto 12px;
-    border-radius: 140px;
-}
-
-/* Initially hide bio details */
-.bio {
-    display: none;
-    margin-top: 10px;
-    color: #555;
-}
-
-/* Button styling */
-button {
-    background: #7bbf9f;
-    color: white;
-    border: none;
-    padding: 10px 15px;
-    border-radius: 5px;
-    cursor: pointer;
-}
-
-button:hover {
-    background: #66a88b;
+/* Moodboard image sizing */
+.mood-img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    margin: 5px;
+    border-radius: 4px;
 }
