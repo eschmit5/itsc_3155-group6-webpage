@@ -3,81 +3,91 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Team Bio</title>
-    <link rel="stylesheet" href="styles.css"> <!-- Link to external CSS file -->
+    <title>Team Bio | Group 6</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
 <header>
     <h1>Meet Group 6</h1>
-    <!-- Example team logo -->
-    <img src="img/team-logo.png" alt="Team Logo" class="team-logo">
-
-    <!-- Navigation menu to switch between sections -->
+    <img src="img/team-logo.png" alt="Group 6 Logo" class="team-logo">
     <nav>
         <button onclick="showSection('bios')">Team Bios</button>
         <button onclick="showSection('vision')">Team Vision</button>
     </nav>
 </header>
 
-<!-- Team bios section (default section) -->
 <div id="bios" class="container">
-    <!-- Each card represents an individual team member -->
-    <div class="card">
-        <img src="https://substackcdn.com/image/fetch/$s_!IHc5!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff95d196a-a36a-4480-b826-c635260be3b8_735x766.jpeg" alt="Salahuddin Ilyas avatar" class="member-avatar">
-        <div class="member-name">Salahuddin Ilyas</div>
-        <div class="member-role"><i class="fas fa-laptop-code"></i> Frontend Developer</div>
+    <div class="card salahuddin-card">
+        <img src="https://substackcdn.com/image/fetch/$s_!IHc5!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff95d196a-a36a-4480-b826-c635260be3b8_735x766.jpeg" alt="Salahuddin avatar" class="member-avatar">
+        <h2 class="member-name">Salahuddin Ilyas</h2>
+        <p class="member-role">Frontend Developer</p>
         <div class="moodboard">
-            <img src="https://upload.wikimedia.org/wikipedia/en/0/00/Windows98.png" alt="Moodboard" class="mood-img" title="Windows 98">
-            <img src="https://miro.medium.com/v2/resize:fit:1100/format:webp/0*6_EScvqK9CSUjJFw.jpg" alt="Inspiration" class="mood-img" title="Tech Inspiration" onerror="this.style.display='none'">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTuQHWvZDqi0sGCK3TSFYFLE7iTt1dYsb_zw&s" alt="Retro computing" class="mood-img" title="Retro aesthetic" onerror="this.style.display='none'">
+            <img src="https://upload.wikimedia.org/wikipedia/en/0/00/Windows98.png" class="mood-img" title="Windows 98">
+            <img src="https://miro.medium.com/v2/resize:fit:1100/format:webp/0*6_EScvqK9CSUjJFw.jpg" class="mood-img" title="Tech Inspiration">
         </div>
-
-        <button onclick="toggleBio('bio1')"><i class="fas fa-user-astronaut">
-    </i> Show Bio</button>
-        <p id="bio1" class="bio">Salahuddin is a skilled frontend developer with 3 years of experience in creating responsive web applications. He draws inspiration from retro design aesthetics and modern web technologies.</p>
+        <button onclick="toggleBio('bio1')">Show Bio</button>
+        <p id="bio1" class="bio">Salahuddin is a skilled frontend developer inspired by retro aesthetics and modern web technologies.</p>
     </div>
 
-
-    <div class="card">
-        <h2 class="member-name">Evan Schmit</h2>
+    <div class="card evan-card">
         <img src="https://eschmitmusic.com/images/gallery_images/01-catchbliss2025/catchbliss2025-4.webp" class="member-avatar">
-        <p class="member-role">Group Communicator and Leader</p>
+        <h2 class="member-name">Evan Schmit</h2>
+        <p class="member-role">Group Communicator & Leader</p>
         <div class="moodboard">
-            <img src="https://eschmitmusic.com/images/gallery_images/01-catchbliss2025/catchbliss2025-1.jpg">
+            <img src="https://eschmitmusic.com/images/gallery_images/01-catchbliss2025/catchbliss2025-1.jpg" class="mood-img">
+            <a href="https://eschmitmusic.com" target="_blank">Portfolio</a>
         </div>
         <button onclick="toggleBio('bio2')">Show Bio</button>
-        <p id="bio2" class="bio">Evan is a dual major in computer science and music, and loves to find ways to mix the two mediums. His current projects include maintaining an open-source free-to-use custom lesson scheduler, a hybrid modular synth improvisatory rave system, and designing new audio-to-visual algorithms for real-time visuals. You can learn more about him on his personal website, <a href="https://eschmitmusic.com">eschmitmusic.com</a>.</p>
+        <p id="bio2" class="bio">Evan mixes computer science and music, designing audio-to-visual algorithms and modular synth systems.</p>
     </div>
 
-    <div class="card">
-    <h2 class="member-name">Tony Mason</h2>
+    <div class="card sai-card">
+        <img src="img/Sai.jpg" alt="Sai Gadipudi" class="member-avatar">
+        <h2 class="member-name">Sai Gadipudi</h2>
+        <p class="member-role">Cybersecurity Specialist</p>
+        <div class="moodboard">
+            <img src="https://cdn.mos.cms.futurecdn.net/rowfg3U5MDSox7RQkD7P8b-1200-80.jpg.webp" class="mood-img" title="Kali Linux">
+            <a href="https://github.com/sagdipud-gif" target="_blank">My GitHub</a>
+        </div>
+        <button onclick="toggleBio('bioSai')">Show Bio</button>
+        <p id="bioSai" class="bio">CS major at UNCC focusing on Cybersecurity and AFROTC Cadet working toward a Space Force commission.</p>
+    </div>
+
+    <div class="card tony-card">
+        <img src="https://api.dicebear.com/9.x/bottts-neutral/svg?seed=Felix" class="member-avatar">
+        <h2 class="member-name">Tony Mason</h2>
         <p class="member-role">Tech Engineer</p>
-<img src="https://api.dicebear.com/9.x/bottts-neutral/svg?seed=Felix">
+        <div class="moodboard">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/1869px-Python-logo-notext.svg.png" class="mood-img">
+        </div>
+        <button onclick="toggleBio('bioTony')">Show Bio</button>
+        <p id="bioTony" class="bio">Tony specializes in networking and security concepts, figuring out how systems work behind the scenes.</p>
     </div>
-    <button onclick="toggleBio('bioTony')">Show Bio</button>
-    <p id="bioTony" class="bio">
-        Tony is into cybersecurity and learning more about how systems actually work behind the scenes.
-        I’ve been working with networking and different security concepts, and I like figuring out
-        how things break and how to fix them. Still learning, but trying to get better every day.
-    </p>
-</div>
 
-    <div class="card">
-        <h2>Emily Johnson</h2>
-        <p>UI/UX Designer</p>
+    <div class="card emily-card">
+        <img src="https://api.dicebear.com/9.x/avataaars/svg?seed=Emily" class="member-avatar">
+        <h2 class="member-name">Emily Johnson</h2>
+        <p class="member-role">UI/UX Designer</p>
+        <div class="moodboard">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Figma-logo.svg" class="mood-img">
+        </div>
         <button onclick="toggleBio('bio3')">Show Bio</button>
-        <p id="bio3" class="bio">Emily is a UI/UX designer with a passion for creating user-friendly interfaces.</p>
+        <p id="bio3" class="bio">Emily is a UI/UX designer with a passion for creating clean, user-friendly digital interfaces.</p>
     </div>
 </div>
 
-<!-- Team vision/mission statement section (hidden by default) -->
 <div id="vision" class="container" style="display: none;">
     <h2>Our Mission Statement</h2>
-    <p>We strive to create a collaborative, inclusive, and innovative environment where team members feel empowered to push boundaries and achieve excellence in their craft. Our mission is to deliver high-quality solutions that meet and exceed our clients' expectations.</p>
+    <p>Group 6 strives to create a collaborative environment where we achieve excellence in Cybersecurity, UI Design, and Software Engineering.</p>
+    <h3>Team Rules</h3>
+    <ul>
+        <li>Respect all members and their creative input.</li>
+        <li>Commit code regularly to the shared repository.</li>
+        <li>Help each other with debugging and technical hurdles.</li>
+    </ul>
 </div>
 
-<script src="script.js"></script> <!-- Link to external JavaScript file -->
-
+<script src="script.js"></script>
 </body>
 </html>
