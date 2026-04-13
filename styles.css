@@ -35,6 +35,22 @@
 }
 .emily-card .member-name { font-family: 'Georgia', serif; }
 
+ /* Mekedes - Data Science Theme */
+.mekedes-card {
+    border-top: 5px solid #38bdf8;
+    background: #f0f9ff;
+}
+
+.mekedes-card .member-name {
+    color: #0284c7;
+    font-family: 'Arial', sans-serif;
+    font-weight: bold;
+}
+
+.mekedes-card .member-role {
+    color: #475569;
+    font-style: italic;
+}
 /* Moodboard image sizing */
 .mood-img {
     width: 40px;
